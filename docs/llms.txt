@@ -11,9 +11,9 @@ API: https://api.talocode.site
 GitHub: https://github.com/talocode
 X: https://x.com/talocode
 
-Agent Wallet UI: https://talocode.site/agent-wallet/
+Agent Wallet UI: https://talocode-wallet.grok.me
 Source: https://github.com/talocode/talocode-agent-wallet
-agent-wallet.talocode.site does not resolve (no DNS record), checked 2026-11-14. The path above is the published build. GitHub Pages is static, so sign-in and payment history are not stored on that host.
+The old static build at https://talocode.site/agent-wallet/ redirects to https://talocode-wallet.grok.me. agent-wallet.talocode.site still has no DNS record.
 Solana Devnet only. Devnet USDC mint: 4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU. Not money. The owner signs. Mainnet is not connected.
 
 Talocode is infrastructure, not a general chatbot. Hosted APIs use Authorization: Bearer TALOCODE_API_KEY.
